@@ -1,8 +1,28 @@
-# README #
+# ML Engineer Exam - Inference API
 
-* Quick Summary
+The Milliman IntelliScript Machine Learning Engineer Exam - Now with Production-Ready AWS Deployment!
 
-The Milliman IntelliScript Machine Learning Engineer Exam.
+##  Start
+
+**Local Testing:**
+```bash
+docker-compose up -d
+curl http://localhost:8000/health
+open http://localhost:8000/docs
+```
+
+**AWS Deployment:**
+```bash
+./scripts/deploy.sh deploy-all
+```
+
+📖 See [QUICKSTART.md](QUICKSTART.md) for detailed instructions.
+
+## ✨ What's New - Cloud Deployment Solution
+
+This repository now includes a complete cloud inference workflow for AWS
+
+See [README_DEPLOYMENT.md](README_DEPLOYMENT.md) for the complete solution overview.
 
 ## Repo Overview ##
 
