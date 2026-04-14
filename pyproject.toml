@@ -9,17 +9,26 @@ dependencies = [
     "pydantic>=2.12.5",
     "pytest>=9.0.2",
     "scikit-learn>=1.8.0",
+    "fastapi>=0.115.0",
+    "uvicorn[standard]>=0.32.0",
+    "python-multipart>=0.0.9",
+    "boto3>=1.35.0",
+    "joblib>=1.4.2",
 ]
 
 [project.optional-dependencies]
 dev = [
     "pytest>=8.0.0",
     "pytest-cov>=4.1.0",
+    "httpx>=0.27.0",
+    "ruff>=0.6.0",
+    "black>=24.0.0",
 ]
 
 [project.scripts]
 run_model_training = "ml_engineer_exam.scripts.run_model_training:main"
 run_prediction = "ml_engineer_exam.scripts.run_prediction:main"
+run_api = "uvicorn ml_engineer_exam.api:app --host 0.0.0.0 --port 8000"
 
 [build-system]
 requires = ["hatchling"]
